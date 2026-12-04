@@ -17,7 +17,7 @@ public class Main {
         String primaryEmail ="";
         String primaryContact="";
 
-        String city="";
+        //String city="";
 
         //Prepare User obj
         User user = new User(
